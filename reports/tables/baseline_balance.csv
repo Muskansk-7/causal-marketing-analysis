@@ -1,0 +1,25 @@
+control,comparison,feature,metric,level,value,abs_value
+No E-Mail,Mens E-Mail,recency,standardized_mean_difference,,0.006832,0.006832
+No E-Mail,Mens E-Mail,history,standardized_mean_difference,,0.007613,0.007613
+No E-Mail,Mens E-Mail,mens,standardized_mean_difference,,-0.004582,0.004582
+No E-Mail,Mens E-Mail,womens,standardized_mean_difference,,0.007589,0.007589
+No E-Mail,Mens E-Mail,newbie,standardized_mean_difference,,-0.000892,0.000892
+No E-Mail,Mens E-Mail,history_segment,max_abs_level_standardized_difference,2) $100 - $200,-0.016360,0.016360
+No E-Mail,Mens E-Mail,zip_code,max_abs_level_standardized_difference,Rural,0.013659,0.013659
+No E-Mail,Mens E-Mail,channel,max_abs_level_standardized_difference,Web,0.011014,0.011014
+No E-Mail,Womens E-Mail,recency,standardized_mean_difference,,0.005180,0.005180
+No E-Mail,Womens E-Mail,history,standardized_mean_difference,,0.006511,0.006511
+No E-Mail,Womens E-Mail,mens,standardized_mean_difference,,-0.008631,0.008631
+No E-Mail,Womens E-Mail,womens,standardized_mean_difference,,0.004946,0.004946
+No E-Mail,Womens E-Mail,newbie,standardized_mean_difference,,0.002557,0.002557
+No E-Mail,Womens E-Mail,history_segment,max_abs_level_standardized_difference,2) $100 - $200,-0.014286,0.014286
+No E-Mail,Womens E-Mail,zip_code,max_abs_level_standardized_difference,Rural,0.003959,0.003959
+No E-Mail,Womens E-Mail,channel,max_abs_level_standardized_difference,Phone,0.008623,0.008623
+Mens E-Mail,Womens E-Mail,recency,standardized_mean_difference,,-0.001649,0.001649
+Mens E-Mail,Womens E-Mail,history,standardized_mean_difference,,-0.001161,0.001161
+Mens E-Mail,Womens E-Mail,mens,standardized_mean_difference,,-0.004048,0.004048
+Mens E-Mail,Womens E-Mail,womens,standardized_mean_difference,,-0.002643,0.002643
+Mens E-Mail,Womens E-Mail,newbie,standardized_mean_difference,,0.003449,0.003449
+Mens E-Mail,Womens E-Mail,history_segment,max_abs_level_standardized_difference,"6) $750 - $1,000",-0.014891,0.014891
+Mens E-Mail,Womens E-Mail,zip_code,max_abs_level_standardized_difference,Surburban,0.010654,0.010654
+Mens E-Mail,Womens E-Mail,channel,max_abs_level_standardized_difference,Phone,0.016900,0.016900

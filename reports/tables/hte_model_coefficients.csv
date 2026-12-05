@@ -1,0 +1,301 @@
+model_spec,comparison,outcome,term,coefficient,hc3_standard_error
+primary_log1p_history,Mens Email vs No Email,spend,intercept,0.4715631676,0.4485811913
+primary_log1p_history,Mens Email vs No Email,spend,treatment,-0.321763182,0.8379312547
+primary_log1p_history,Mens Email vs No Email,spend,recency_z,-0.1712914519,0.0761191528
+primary_log1p_history,Mens Email vs No Email,spend,history_z,0.1284057553,0.105962202
+primary_log1p_history,Mens Email vs No Email,spend,newbie,-0.6219118571,0.156308969
+primary_log1p_history,Mens Email vs No Email,spend,mens,0.6160105924,0.3926188325
+primary_log1p_history,Mens Email vs No Email,spend,womens,0.4088555026,0.4216081725
+primary_log1p_history,Mens Email vs No Email,spend,channel[Multichannel],-0.3018866674,0.2686965741
+primary_log1p_history,Mens Email vs No Email,spend,channel[Phone],-0.01805104526,0.1727874344
+primary_log1p_history,Mens Email vs No Email,spend,zip_code[Rural],0.07236774739,0.2253569052
+primary_log1p_history,Mens Email vs No Email,spend,zip_code[Urban],-0.09424468031,0.1747228631
+primary_log1p_history,Mens Email vs No Email,spend,treatment:recency_z,-0.06268217264,0.146988536
+primary_log1p_history,Mens Email vs No Email,spend,treatment:history_z,0.08279511143,0.1911547791
+primary_log1p_history,Mens Email vs No Email,spend,treatment:newbie,0.3239438691,0.2944481355
+primary_log1p_history,Mens Email vs No Email,spend,treatment:mens,1.010234311,0.7499711689
+primary_log1p_history,Mens Email vs No Email,spend,treatment:womens,0.9481542478,0.7595548223
+primary_log1p_history,Mens Email vs No Email,spend,treatment:channel[Multichannel],0.04038120937,0.5399133994
+primary_log1p_history,Mens Email vs No Email,spend,treatment:channel[Phone],-0.2940801795,0.3088573945
+primary_log1p_history,Mens Email vs No Email,spend,treatment:zip_code[Rural],-0.02216696372,0.4280463324
+primary_log1p_history,Mens Email vs No Email,spend,treatment:zip_code[Urban],-0.05934188648,0.3164881997
+primary_log1p_history,Mens Email vs No Email,conversion,intercept,0.005032409717,0.002724056909
+primary_log1p_history,Mens Email vs No Email,conversion,treatment,-0.0005822116931,0.004985627049
+primary_log1p_history,Mens Email vs No Email,conversion,recency_z,-0.002104008066,0.000513233848
+primary_log1p_history,Mens Email vs No Email,conversion,history_z,0.001324722245,0.0005954179057
+primary_log1p_history,Mens Email vs No Email,conversion,newbie,-0.004581418186,0.001022936822
+primary_log1p_history,Mens Email vs No Email,conversion,mens,0.002567663519,0.002262116979
+primary_log1p_history,Mens Email vs No Email,conversion,womens,0.002217033557,0.002320330766
+primary_log1p_history,Mens Email vs No Email,conversion,channel[Multichannel],-0.001171046014,0.002005575131
+primary_log1p_history,Mens Email vs No Email,conversion,channel[Phone],-0.000355174119,0.001088802818
+primary_log1p_history,Mens Email vs No Email,conversion,zip_code[Rural],0.003059461965,0.00176838652
+primary_log1p_history,Mens Email vs No Email,conversion,zip_code[Urban],0.0004958490254,0.001080890741
+primary_log1p_history,Mens Email vs No Email,conversion,treatment:recency_z,0.0002430646524,0.000930924386
+primary_log1p_history,Mens Email vs No Email,conversion,treatment:history_z,0.001126179543,0.001099625872
+primary_log1p_history,Mens Email vs No Email,conversion,treatment:newbie,0.0007055609435,0.00184541909
+primary_log1p_history,Mens Email vs No Email,conversion,treatment:mens,0.007714481226,0.004279233857
+primary_log1p_history,Mens Email vs No Email,conversion,treatment:womens,0.007443989041,0.004278675017
+primary_log1p_history,Mens Email vs No Email,conversion,treatment:channel[Multichannel],0.000303426186,0.003665592731
+primary_log1p_history,Mens Email vs No Email,conversion,treatment:channel[Phone],-0.001765469109,0.001920427407
+primary_log1p_history,Mens Email vs No Email,conversion,treatment:zip_code[Rural],-0.001941918383,0.002923429523
+primary_log1p_history,Mens Email vs No Email,conversion,treatment:zip_code[Urban],-0.000757448112,0.0019663176
+primary_log1p_history,Mens Email vs No Email,visit,intercept,0.07233500275,0.01068944084
+primary_log1p_history,Mens Email vs No Email,visit,treatment,0.006062047256,0.01684266294
+primary_log1p_history,Mens Email vs No Email,visit,recency_z,-0.02249718198,0.002152011369
+primary_log1p_history,Mens Email vs No Email,visit,history_z,0.01233909279,0.002459575529
+primary_log1p_history,Mens Email vs No Email,visit,newbie,-0.06280541343,0.004153793137
+primary_log1p_history,Mens Email vs No Email,visit,mens,0.07017748302,0.009203140977
+primary_log1p_history,Mens Email vs No Email,visit,womens,0.0662101423,0.009258406517
+primary_log1p_history,Mens Email vs No Email,visit,channel[Multichannel],-0.01943540862,0.007937431989
+primary_log1p_history,Mens Email vs No Email,visit,channel[Phone],-0.03114797636,0.004381836917
+primary_log1p_history,Mens Email vs No Email,visit,zip_code[Rural],0.05221248719,0.007020532787
+primary_log1p_history,Mens Email vs No Email,visit,zip_code[Urban],-0.003711964445,0.004365955429
+primary_log1p_history,Mens Email vs No Email,visit,treatment:recency_z,-0.003822955802,0.003436451554
+primary_log1p_history,Mens Email vs No Email,visit,treatment:history_z,0.001321232909,0.003931275334
+primary_log1p_history,Mens Email vs No Email,visit,treatment:newbie,-0.003901436777,0.00666974852
+primary_log1p_history,Mens Email vs No Email,visit,treatment:mens,0.06295237818,0.01449447468
+primary_log1p_history,Mens Email vs No Email,visit,treatment:womens,0.06437907731,0.01454046963
+primary_log1p_history,Mens Email vs No Email,visit,treatment:channel[Multichannel],-0.004095396819,0.01254109342
+primary_log1p_history,Mens Email vs No Email,visit,treatment:channel[Phone],6.267515683e-05,0.007043998476
+primary_log1p_history,Mens Email vs No Email,visit,treatment:zip_code[Rural],0.000312024711,0.01080861179
+primary_log1p_history,Mens Email vs No Email,visit,treatment:zip_code[Urban],0.005923207116,0.007088567059
+sensitivity_history_segment,Mens Email vs No Email,spend,intercept,0.5198035279,0.4727628485
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment,-0.5467990759,0.8575389085
+sensitivity_history_segment,Mens Email vs No Email,spend,recency_z,-0.1562134349,0.07502068823
+sensitivity_history_segment,Mens Email vs No Email,spend,history_segment[2) $100 - $200],-0.1384712766,0.1659348441
+sensitivity_history_segment,Mens Email vs No Email,spend,history_segment[3) $200 - $350],0.3025711954,0.285790118
+sensitivity_history_segment,Mens Email vs No Email,spend,history_segment[4) $350 - $500],0.3188459758,0.3190572715
+sensitivity_history_segment,Mens Email vs No Email,spend,history_segment[5) $500 - $750],0.2793268527,0.2796243321
+sensitivity_history_segment,Mens Email vs No Email,spend,"history_segment[6) $750 - $1,000]",0.04428331134,0.3257817864
+sensitivity_history_segment,Mens Email vs No Email,spend,"history_segment[7) $1,000 +]",1.801896393,1.392564455
+sensitivity_history_segment,Mens Email vs No Email,spend,newbie,-0.6375587204,0.1594630059
+sensitivity_history_segment,Mens Email vs No Email,spend,mens,0.4890228123,0.4083773712
+sensitivity_history_segment,Mens Email vs No Email,spend,womens,0.2754282775,0.4443930974
+sensitivity_history_segment,Mens Email vs No Email,spend,channel[Multichannel],-0.4045117612,0.2920376198
+sensitivity_history_segment,Mens Email vs No Email,spend,channel[Phone],-0.01612836978,0.1736884908
+sensitivity_history_segment,Mens Email vs No Email,spend,zip_code[Rural],0.06975336764,0.2257470009
+sensitivity_history_segment,Mens Email vs No Email,spend,zip_code[Urban],-0.09613921845,0.1759381041
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:recency_z,-0.05771993438,0.1471130312
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:history_segment[2) $100 - $200],0.1752695741,0.3369504435
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:history_segment[3) $200 - $350],-0.2338082031,0.4297749178
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:history_segment[4) $350 - $500],0.8299348542,0.6638710375
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:history_segment[5) $500 - $750],-0.02439445989,0.6362518048
+sensitivity_history_segment,Mens Email vs No Email,spend,"treatment:history_segment[6) $750 - $1,000]",0.2520823229,0.8031712157
+sensitivity_history_segment,Mens Email vs No Email,spend,"treatment:history_segment[7) $1,000 +]",0.09912869724,2.111529777
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:newbie,0.383604068,0.2947119534
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:mens,1.100658152,0.7736119451
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:womens,1.047505696,0.788279648
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:channel[Multichannel],0.009039074804,0.5763493478
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:channel[Phone],-0.2958201416,0.309183064
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:zip_code[Rural],-0.008525920577,0.428688539
+sensitivity_history_segment,Mens Email vs No Email,spend,treatment:zip_code[Urban],-0.04728514834,0.3179245475
+sensitivity_history_segment,Mens Email vs No Email,conversion,intercept,0.004391543952,0.00270743184
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment,-0.0009311818118,0.004906306628
+sensitivity_history_segment,Mens Email vs No Email,conversion,recency_z,-0.00204566904,0.0005204939579
+sensitivity_history_segment,Mens Email vs No Email,conversion,history_segment[2) $100 - $200],-0.0004821516326,0.001178705324
+sensitivity_history_segment,Mens Email vs No Email,conversion,history_segment[3) $200 - $350],0.001570358423,0.001643902264
+sensitivity_history_segment,Mens Email vs No Email,conversion,history_segment[4) $350 - $500],0.005291077509,0.002535185169
+sensitivity_history_segment,Mens Email vs No Email,conversion,history_segment[5) $500 - $750],0.002218569871,0.002075965277
+sensitivity_history_segment,Mens Email vs No Email,conversion,"history_segment[6) $750 - $1,000]",0.001026997911,0.003159803262
+sensitivity_history_segment,Mens Email vs No Email,conversion,"history_segment[7) $1,000 +]",0.009966535495,0.005991988886
+sensitivity_history_segment,Mens Email vs No Email,conversion,newbie,-0.004317542567,0.001051425276
+sensitivity_history_segment,Mens Email vs No Email,conversion,mens,0.00210934979,0.002294091861
+sensitivity_history_segment,Mens Email vs No Email,conversion,womens,0.001725650803,0.002370645685
+sensitivity_history_segment,Mens Email vs No Email,conversion,channel[Multichannel],-0.001841947306,0.002101081948
+sensitivity_history_segment,Mens Email vs No Email,conversion,channel[Phone],-0.0003510276863,0.001090460519
+sensitivity_history_segment,Mens Email vs No Email,conversion,zip_code[Rural],0.003060908973,0.001769272675
+sensitivity_history_segment,Mens Email vs No Email,conversion,zip_code[Urban],0.0004942771429,0.001085433431
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:recency_z,0.0002871981843,0.0009381366271
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:history_segment[2) $100 - $200],-0.0001279348221,0.002113249035
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:history_segment[3) $200 - $350],0.001945126608,0.002895058157
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:history_segment[4) $350 - $500],0.002299501254,0.004292258776
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:history_segment[5) $500 - $750],0.0009374613707,0.004074787725
+sensitivity_history_segment,Mens Email vs No Email,conversion,"treatment:history_segment[6) $750 - $1,000]",0.01191107177,0.007272896036
+sensitivity_history_segment,Mens Email vs No Email,conversion,"treatment:history_segment[7) $1,000 +]",0.001661758739,0.009577594004
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:newbie,0.0005058560096,0.001862902582
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:mens,0.007134750683,0.004387261469
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:womens,0.006930851966,0.004394947461
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:channel[Multichannel],-0.00012035242,0.003835761137
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:channel[Phone],-0.001757338369,0.0019221146
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:zip_code[Rural],-0.001934223303,0.002923696594
+sensitivity_history_segment,Mens Email vs No Email,conversion,treatment:zip_code[Urban],-0.0006588692065,0.001970442308
+sensitivity_history_segment,Mens Email vs No Email,visit,intercept,0.06766007055,0.01067930355
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment,0.003799625125,0.01680508064
+sensitivity_history_segment,Mens Email vs No Email,visit,recency_z,-0.02188828829,0.002162317345
+sensitivity_history_segment,Mens Email vs No Email,visit,history_segment[2) $100 - $200],0.0007326949316,0.005183460445
+sensitivity_history_segment,Mens Email vs No Email,visit,history_segment[3) $200 - $350],0.01629567679,0.006490820857
+sensitivity_history_segment,Mens Email vs No Email,visit,history_segment[4) $350 - $500],0.02911145922,0.008933189191
+sensitivity_history_segment,Mens Email vs No Email,visit,history_segment[5) $500 - $750],0.02676050753,0.009106030259
+sensitivity_history_segment,Mens Email vs No Email,visit,"history_segment[6) $750 - $1,000]",0.06270408279,0.01577534067
+sensitivity_history_segment,Mens Email vs No Email,visit,"history_segment[7) $1,000 +]",0.06343119486,0.01884841159
+sensitivity_history_segment,Mens Email vs No Email,visit,newbie,-0.0650642715,0.004288250883
+sensitivity_history_segment,Mens Email vs No Email,visit,mens,0.06574080006,0.009379220987
+sensitivity_history_segment,Mens Email vs No Email,visit,womens,0.0615872998,0.009425576482
+sensitivity_history_segment,Mens Email vs No Email,visit,channel[Multichannel],-0.02388743457,0.008208924915
+sensitivity_history_segment,Mens Email vs No Email,visit,channel[Phone],-0.03103907164,0.004381596485
+sensitivity_history_segment,Mens Email vs No Email,visit,zip_code[Rural],0.05211440872,0.007023549464
+sensitivity_history_segment,Mens Email vs No Email,visit,zip_code[Urban],-0.003686726229,0.00436624987
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:recency_z,-0.00385215922,0.00345908106
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:history_segment[2) $100 - $200],0.0001509623797,0.008463259011
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:history_segment[3) $200 - $350],0.0001945886638,0.01028812746
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:history_segment[4) $350 - $500],0.006994781053,0.01410906883
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:history_segment[5) $500 - $750],0.0150180271,0.01512210914
+sensitivity_history_segment,Mens Email vs No Email,visit,"treatment:history_segment[6) $750 - $1,000]",-0.03245625333,0.02372906693
+sensitivity_history_segment,Mens Email vs No Email,visit,"treatment:history_segment[7) $1,000 +]",0.01249793949,0.02881819095
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:newbie,-0.003833763399,0.006997267572
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:mens,0.0637523838,0.01477289711
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:womens,0.06552120286,0.01481687762
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:channel[Multichannel],-0.005470211003,0.01299261591
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:channel[Phone],-9.852679002e-05,0.007044213396
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:zip_code[Rural],0.0004230035433,0.01081548654
+sensitivity_history_segment,Mens Email vs No Email,visit,treatment:zip_code[Urban],0.00605257229,0.007089540855
+primary_log1p_history,Womens Email vs No Email,spend,intercept,0.4721946819,0.4487757972
+primary_log1p_history,Womens Email vs No Email,spend,treatment,0.2516703265,0.6355009778
+primary_log1p_history,Womens Email vs No Email,spend,recency_z,-0.1712583868,0.0761044592
+primary_log1p_history,Womens Email vs No Email,spend,history_z,0.1280726432,0.1056873133
+primary_log1p_history,Womens Email vs No Email,spend,newbie,-0.6219118571,0.156308969
+primary_log1p_history,Womens Email vs No Email,spend,mens,0.6160105924,0.3926188325
+primary_log1p_history,Womens Email vs No Email,spend,womens,0.4088555026,0.4216081725
+primary_log1p_history,Womens Email vs No Email,spend,channel[Multichannel],-0.3018866674,0.2686965741
+primary_log1p_history,Womens Email vs No Email,spend,channel[Phone],-0.01805104526,0.1727874344
+primary_log1p_history,Womens Email vs No Email,spend,zip_code[Rural],0.07236774739,0.2253569052
+primary_log1p_history,Womens Email vs No Email,spend,zip_code[Urban],-0.09424468031,0.1747228631
+primary_log1p_history,Womens Email vs No Email,spend,treatment:recency_z,-0.05303928779,0.1318744801
+primary_log1p_history,Womens Email vs No Email,spend,treatment:history_z,-0.1821508447,0.1789284031
+primary_log1p_history,Womens Email vs No Email,spend,treatment:newbie,0.6199477305,0.2545308543
+primary_log1p_history,Womens Email vs No Email,spend,treatment:mens,-0.5674371824,0.5439275434
+primary_log1p_history,Womens Email vs No Email,spend,treatment:womens,-0.2065263254,0.5882159037
+primary_log1p_history,Womens Email vs No Email,spend,treatment:channel[Multichannel],0.9586229943,0.5074201736
+primary_log1p_history,Womens Email vs No Email,spend,treatment:channel[Phone],-0.1911776544,0.2686896661
+primary_log1p_history,Womens Email vs No Email,spend,treatment:zip_code[Rural],0.3636093132,0.3756312093
+primary_log1p_history,Womens Email vs No Email,spend,treatment:zip_code[Urban],0.5080967626,0.2870186573
+primary_log1p_history,Womens Email vs No Email,conversion,intercept,0.005039201555,0.002724716916
+primary_log1p_history,Womens Email vs No Email,conversion,treatment,-0.001838587876,0.004267751128
+primary_log1p_history,Womens Email vs No Email,conversion,recency_z,-0.00210360192,0.0005131347763
+primary_log1p_history,Womens Email vs No Email,conversion,history_z,0.001321285631,0.0005938732636
+primary_log1p_history,Womens Email vs No Email,conversion,newbie,-0.004581418186,0.001022936822
+primary_log1p_history,Womens Email vs No Email,conversion,mens,0.002567663519,0.002262116979
+primary_log1p_history,Womens Email vs No Email,conversion,womens,0.002217033557,0.002320330766
+primary_log1p_history,Womens Email vs No Email,conversion,channel[Multichannel],-0.001171046014,0.002005575131
+primary_log1p_history,Womens Email vs No Email,conversion,channel[Phone],-0.000355174119,0.001088802818
+primary_log1p_history,Womens Email vs No Email,conversion,zip_code[Rural],0.003059461965,0.00176838652
+primary_log1p_history,Womens Email vs No Email,conversion,zip_code[Urban],0.0004958490254,0.001080890741
+primary_log1p_history,Womens Email vs No Email,conversion,treatment:recency_z,0.0004279644248,0.0008510212498
+primary_log1p_history,Womens Email vs No Email,conversion,treatment:history_z,-0.0009432003304,0.000981320675
+primary_log1p_history,Womens Email vs No Email,conversion,treatment:newbie,0.004255391272,0.001621348953
+primary_log1p_history,Womens Email vs No Email,conversion,treatment:mens,-2.482167438e-05,0.003653863496
+primary_log1p_history,Womens Email vs No Email,conversion,treatment:womens,0.004494100963,0.003666168021
+primary_log1p_history,Womens Email vs No Email,conversion,treatment:channel[Multichannel],0.004187278733,0.003334973684
+primary_log1p_history,Womens Email vs No Email,conversion,treatment:channel[Phone],-0.001720010516,0.001704706407
+primary_log1p_history,Womens Email vs No Email,conversion,treatment:zip_code[Rural],0.001025240182,0.002742471864
+primary_log1p_history,Womens Email vs No Email,conversion,treatment:zip_code[Urban],0.001159249677,0.001734766448
+primary_log1p_history,Womens Email vs No Email,visit,intercept,0.07240064689,0.01069229292
+primary_log1p_history,Womens Email vs No Email,visit,treatment,0.009325541433,0.01619997986
+primary_log1p_history,Womens Email vs No Email,visit,recency_z,-0.02249283926,0.002151595957
+primary_log1p_history,Womens Email vs No Email,visit,history_z,0.01230708253,0.002453194861
+primary_log1p_history,Womens Email vs No Email,visit,newbie,-0.06280541343,0.004153793137
+primary_log1p_history,Womens Email vs No Email,visit,mens,0.07017748302,0.009203140977
+primary_log1p_history,Womens Email vs No Email,visit,womens,0.0662101423,0.009258406517
+primary_log1p_history,Womens Email vs No Email,visit,channel[Multichannel],-0.01943540862,0.007937431989
+primary_log1p_history,Womens Email vs No Email,visit,channel[Phone],-0.03114797636,0.004381836917
+primary_log1p_history,Womens Email vs No Email,visit,zip_code[Rural],0.05221248719,0.007020532787
+primary_log1p_history,Womens Email vs No Email,visit,zip_code[Urban],-0.003711964445,0.004365955429
+primary_log1p_history,Womens Email vs No Email,visit,treatment:recency_z,0.00334084378,0.003302136715
+primary_log1p_history,Womens Email vs No Email,visit,treatment:history_z,-0.001855103248,0.003775345909
+primary_log1p_history,Womens Email vs No Email,visit,treatment:newbie,0.009608509827,0.00636883808
+primary_log1p_history,Womens Email vs No Email,visit,treatment:mens,-0.0005430488506,0.01409114486
+primary_log1p_history,Womens Email vs No Email,visit,treatment:womens,0.06271632392,0.01399831778
+primary_log1p_history,Womens Email vs No Email,visit,treatment:channel[Multichannel],0.001124532186,0.01199370422
+primary_log1p_history,Womens Email vs No Email,visit,treatment:channel[Phone],-0.0008328458382,0.006738646963
+primary_log1p_history,Womens Email vs No Email,visit,treatment:zip_code[Rural],-0.01681553743,0.01039543821
+primary_log1p_history,Womens Email vs No Email,visit,treatment:zip_code[Urban],-0.0003015054573,0.006769666972
+sensitivity_history_segment,Womens Email vs No Email,spend,intercept,0.5199318486,0.472779975
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment,0.6524548008,0.6666344434
+sensitivity_history_segment,Womens Email vs No Email,spend,recency_z,-0.1561832804,0.07500620667
+sensitivity_history_segment,Womens Email vs No Email,spend,history_segment[2) $100 - $200],-0.1384712766,0.1659348441
+sensitivity_history_segment,Womens Email vs No Email,spend,history_segment[3) $200 - $350],0.3025711954,0.285790118
+sensitivity_history_segment,Womens Email vs No Email,spend,history_segment[4) $350 - $500],0.3188459758,0.3190572715
+sensitivity_history_segment,Womens Email vs No Email,spend,history_segment[5) $500 - $750],0.2793268527,0.2796243321
+sensitivity_history_segment,Womens Email vs No Email,spend,"history_segment[6) $750 - $1,000]",0.04428331134,0.3257817864
+sensitivity_history_segment,Womens Email vs No Email,spend,"history_segment[7) $1,000 +]",1.801896393,1.392564455
+sensitivity_history_segment,Womens Email vs No Email,spend,newbie,-0.6375587204,0.1594630059
+sensitivity_history_segment,Womens Email vs No Email,spend,mens,0.4890228123,0.4083773712
+sensitivity_history_segment,Womens Email vs No Email,spend,womens,0.2754282775,0.4443930974
+sensitivity_history_segment,Womens Email vs No Email,spend,channel[Multichannel],-0.4045117612,0.2920376198
+sensitivity_history_segment,Womens Email vs No Email,spend,channel[Phone],-0.01612836978,0.1736884908
+sensitivity_history_segment,Womens Email vs No Email,spend,zip_code[Rural],0.06975336764,0.2257470009
+sensitivity_history_segment,Womens Email vs No Email,spend,zip_code[Urban],-0.09613921845,0.1759381041
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:recency_z,-0.01796928092,0.1310663498
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:history_segment[2) $100 - $200],-0.1489195061,0.311484185
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:history_segment[3) $200 - $350],-1.075188594,0.4018845704
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:history_segment[4) $350 - $500],-0.9204640053,0.4762573717
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:history_segment[5) $500 - $750],0.1674659095,0.6697250893
+sensitivity_history_segment,Womens Email vs No Email,spend,"treatment:history_segment[6) $750 - $1,000]",-0.4631833156,0.6602812407
+sensitivity_history_segment,Womens Email vs No Email,spend,"treatment:history_segment[7) $1,000 +]",1.419452405,2.288024675
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:newbie,0.3069479201,0.2571542615
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:mens,-0.5260271658,0.5639391244
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:womens,-0.1523960056,0.6167346427
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:channel[Multichannel],0.9790978225,0.5405692839
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:channel[Phone],-0.1904470817,0.269470564
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:zip_code[Rural],0.3722334407,0.3751326878
+sensitivity_history_segment,Womens Email vs No Email,spend,treatment:zip_code[Urban],0.5164916314,0.2866972376
+sensitivity_history_segment,Womens Email vs No Email,conversion,intercept,0.004393224356,0.002707518042
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment,0.0003678083313,0.004235257683
+sensitivity_history_segment,Womens Email vs No Email,conversion,recency_z,-0.002045274156,0.0005203934847
+sensitivity_history_segment,Womens Email vs No Email,conversion,history_segment[2) $100 - $200],-0.0004821516326,0.001178705324
+sensitivity_history_segment,Womens Email vs No Email,conversion,history_segment[3) $200 - $350],0.001570358423,0.001643902264
+sensitivity_history_segment,Womens Email vs No Email,conversion,history_segment[4) $350 - $500],0.005291077509,0.002535185169
+sensitivity_history_segment,Womens Email vs No Email,conversion,history_segment[5) $500 - $750],0.002218569871,0.002075965277
+sensitivity_history_segment,Womens Email vs No Email,conversion,"history_segment[6) $750 - $1,000]",0.001026997911,0.003159803262
+sensitivity_history_segment,Womens Email vs No Email,conversion,"history_segment[7) $1,000 +]",0.009966535495,0.005991988886
+sensitivity_history_segment,Womens Email vs No Email,conversion,newbie,-0.004317542567,0.001051425276
+sensitivity_history_segment,Womens Email vs No Email,conversion,mens,0.00210934979,0.002294091861
+sensitivity_history_segment,Womens Email vs No Email,conversion,womens,0.001725650803,0.002370645685
+sensitivity_history_segment,Womens Email vs No Email,conversion,channel[Multichannel],-0.001841947306,0.002101081948
+sensitivity_history_segment,Womens Email vs No Email,conversion,channel[Phone],-0.0003510276863,0.001090460519
+sensitivity_history_segment,Womens Email vs No Email,conversion,zip_code[Rural],0.003060908973,0.001769272675
+sensitivity_history_segment,Womens Email vs No Email,conversion,zip_code[Urban],0.0004942771429,0.001085433431
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:recency_z,0.0005949098276,0.0008547951908
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:history_segment[2) $100 - $200],9.635400972e-05,0.002025583281
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:history_segment[3) $200 - $350],-0.005657354211,0.002390389478
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:history_segment[4) $350 - $500],-0.00729479565,0.003474881848
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:history_segment[5) $500 - $750],0.002860293233,0.003952871945
+sensitivity_history_segment,Womens Email vs No Email,conversion,"treatment:history_segment[6) $750 - $1,000]",0.001034366578,0.006015934459
+sensitivity_history_segment,Womens Email vs No Email,conversion,"treatment:history_segment[7) $1,000 +]",0.004101630897,0.009966239259
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:newbie,0.001999050477,0.001652982705
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:mens,0.0002515587602,0.003683293627
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:womens,0.004830704502,0.00374088188
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:channel[Multichannel],0.004576566569,0.003442455467
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:channel[Phone],-0.001728878743,0.001705687698
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:zip_code[Rural],0.001055130831,0.002743469744
+sensitivity_history_segment,Womens Email vs No Email,conversion,treatment:zip_code[Urban],0.001186378404,0.001736611196
+sensitivity_history_segment,Womens Email vs No Email,visit,intercept,0.06767805057,0.01067947191
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment,0.01477967607,0.01620729414
+sensitivity_history_segment,Womens Email vs No Email,visit,recency_z,-0.0218840631,0.002161899944
+sensitivity_history_segment,Womens Email vs No Email,visit,history_segment[2) $100 - $200],0.0007326949316,0.005183460445
+sensitivity_history_segment,Womens Email vs No Email,visit,history_segment[3) $200 - $350],0.01629567679,0.006490820857
+sensitivity_history_segment,Womens Email vs No Email,visit,history_segment[4) $350 - $500],0.02911145922,0.008933189191
+sensitivity_history_segment,Womens Email vs No Email,visit,history_segment[5) $500 - $750],0.02676050753,0.009106030259
+sensitivity_history_segment,Womens Email vs No Email,visit,"history_segment[6) $750 - $1,000]",0.06270408279,0.01577534067
+sensitivity_history_segment,Womens Email vs No Email,visit,"history_segment[7) $1,000 +]",0.06343119486,0.01884841159
+sensitivity_history_segment,Womens Email vs No Email,visit,newbie,-0.0650642715,0.004288250883
+sensitivity_history_segment,Womens Email vs No Email,visit,mens,0.06574080006,0.009379220987
+sensitivity_history_segment,Womens Email vs No Email,visit,womens,0.0615872998,0.009425576482
+sensitivity_history_segment,Womens Email vs No Email,visit,channel[Multichannel],-0.02388743457,0.008208924915
+sensitivity_history_segment,Womens Email vs No Email,visit,channel[Phone],-0.03103907164,0.004381596485
+sensitivity_history_segment,Womens Email vs No Email,visit,zip_code[Rural],0.05211440872,0.007023549464
+sensitivity_history_segment,Womens Email vs No Email,visit,zip_code[Urban],-0.003686726229,0.00436624987
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:recency_z,0.003730113537,0.003317588631
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:history_segment[2) $100 - $200],-0.003132816462,0.00810721839
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:history_segment[3) $200 - $350],-0.01596237909,0.009748857921
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:history_segment[4) $350 - $500],-0.007709536762,0.01338883408
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:history_segment[5) $500 - $750],0.01133508838,0.0143727291
+sensitivity_history_segment,Womens Email vs No Email,visit,"treatment:history_segment[6) $750 - $1,000]",-0.007876932868,0.02385968076
+sensitivity_history_segment,Womens Email vs No Email,visit,"treatment:history_segment[7) $1,000 +]",0.0003656600412,0.02842903886
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:newbie,0.005304082093,0.006646603477
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:mens,-5.227156302e-05,0.01434728319
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:womens,0.06343108738,0.01425703179
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:channel[Multichannel],0.0007263115217,0.01241077622
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:channel[Phone],-0.00091463886,0.006738113763
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:zip_code[Rural],-0.01644108993,0.01039896471
+sensitivity_history_segment,Womens Email vs No Email,visit,treatment:zip_code[Urban],-0.000403813742,0.006769008358

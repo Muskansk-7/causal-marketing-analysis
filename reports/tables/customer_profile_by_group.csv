@@ -1,0 +1,58 @@
+feature,category,segment,n,share
+history_segment,1) $0 - $100,Mens E-Mail,7724,0.362510
+history_segment,2) $100 - $200,Mens E-Mail,4691,0.220162
+history_segment,3) $200 - $350,Mens E-Mail,4090,0.191956
+history_segment,4) $350 - $500,Mens E-Mail,2097,0.098418
+history_segment,5) $500 - $750,Mens E-Mail,1597,0.074952
+history_segment,"6) $750 - $1,000",Mens E-Mail,644,0.030225
+history_segment,"7) $1,000 +",Mens E-Mail,464,0.021777
+history_segment,1) $0 - $100,No E-Mail,7612,0.357270
+history_segment,2) $100 - $200,No E-Mail,4836,0.226978
+history_segment,3) $200 - $350,No E-Mail,4044,0.189806
+history_segment,4) $350 - $500,No E-Mail,2124,0.099690
+history_segment,5) $500 - $750,No E-Mail,1652,0.077537
+history_segment,"6) $750 - $1,000",No E-Mail,622,0.029194
+history_segment,"7) $1,000 +",No E-Mail,416,0.019525
+history_segment,1) $0 - $100,Womens E-Mail,7634,0.356946
+history_segment,2) $100 - $200,Womens E-Mail,4727,0.221022
+history_segment,3) $200 - $350,Womens E-Mail,4155,0.194277
+history_segment,4) $350 - $500,Womens E-Mail,2188,0.102305
+history_segment,5) $500 - $750,Womens E-Mail,1662,0.077711
+history_segment,"6) $750 - $1,000",Womens E-Mail,593,0.027727
+history_segment,"7) $1,000 +",Womens E-Mail,428,0.020012
+zip_code,Rural,Mens E-Mail,3243,0.152204
+zip_code,Surburban,Mens E-Mail,9501,0.445910
+zip_code,Urban,Mens E-Mail,8563,0.401887
+zip_code,Rural,No E-Mail,3139,0.147329
+zip_code,Surburban,No E-Mail,9625,0.451751
+zip_code,Urban,No E-Mail,8542,0.400920
+zip_code,Rural,Womens E-Mail,3181,0.148735
+zip_code,Surburban,Womens E-Mail,9650,0.451209
+zip_code,Urban,Womens E-Mail,8556,0.400056
+channel,Multichannel,Mens E-Mail,2577,0.120946
+channel,Phone,Mens E-Mail,9240,0.433660
+channel,Web,Mens E-Mail,9490,0.445394
+channel,Multichannel,No E-Mail,2606,0.122313
+channel,Phone,No E-Mail,9327,0.437764
+channel,Web,No E-Mail,9373,0.439923
+channel,Multichannel,Womens E-Mail,2579,0.120587
+channel,Phone,Womens E-Mail,9454,0.442044
+channel,Web,Womens E-Mail,9354,0.437368
+mens,0,Mens E-Mail,9568,0.449054
+mens,1,Mens E-Mail,11739,0.550946
+mens,0,No E-Mail,9519,0.446776
+mens,1,No E-Mail,11787,0.553224
+mens,0,Womens E-Mail,9647,0.451068
+mens,1,Womens E-Mail,11740,0.548932
+womens,0,Mens E-Mail,9558,0.448585
+womens,1,Mens E-Mail,11749,0.551415
+womens,0,No E-Mail,9638,0.452361
+womens,1,No E-Mail,11668,0.547639
+womens,0,Womens E-Mail,9622,0.449899
+womens,1,Womens E-Mail,11765,0.550101
+newbie,0,Mens E-Mail,10621,0.498475
+newbie,1,Mens E-Mail,10686,0.501525
+newbie,0,No E-Mail,10611,0.498029
+newbie,1,No E-Mail,10695,0.501971
+newbie,0,Womens E-Mail,10624,0.496750
+newbie,1,Womens E-Mail,10763,0.503250

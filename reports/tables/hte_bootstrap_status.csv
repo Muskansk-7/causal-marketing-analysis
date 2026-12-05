@@ -1,0 +1,19 @@
+model_spec,comparison,outcome,feature,attempted_replicates,successful_replicates,failed_replicates,seed,status,handling
+primary_log1p_history,Mens Email vs No Email,spend,recency,1000,1000,0,20261209,ok,all replicates succeeded; max-t computed over full grid
+primary_log1p_history,Mens Email vs No Email,conversion,recency,1000,1000,0,20261209,ok,all replicates succeeded; max-t computed over full grid
+primary_log1p_history,Mens Email vs No Email,visit,recency,1000,1000,0,20261209,ok,all replicates succeeded; max-t computed over full grid
+primary_log1p_history,Mens Email vs No Email,spend,history,1000,1000,0,20261209,ok,all replicates succeeded; max-t computed over full grid
+primary_log1p_history,Mens Email vs No Email,conversion,history,1000,1000,0,20261209,ok,all replicates succeeded; max-t computed over full grid
+primary_log1p_history,Mens Email vs No Email,visit,history,1000,1000,0,20261209,ok,all replicates succeeded; max-t computed over full grid
+sensitivity_history_segment,Mens Email vs No Email,spend,recency,1000,1000,0,20261210,ok,all replicates succeeded; max-t computed over full grid
+sensitivity_history_segment,Mens Email vs No Email,conversion,recency,1000,1000,0,20261210,ok,all replicates succeeded; max-t computed over full grid
+sensitivity_history_segment,Mens Email vs No Email,visit,recency,1000,1000,0,20261210,ok,all replicates succeeded; max-t computed over full grid
+primary_log1p_history,Womens Email vs No Email,spend,recency,1000,1000,0,20261309,ok,all replicates succeeded; max-t computed over full grid
+primary_log1p_history,Womens Email vs No Email,conversion,recency,1000,1000,0,20261309,ok,all replicates succeeded; max-t computed over full grid
+primary_log1p_history,Womens Email vs No Email,visit,recency,1000,1000,0,20261309,ok,all replicates succeeded; max-t computed over full grid
+primary_log1p_history,Womens Email vs No Email,spend,history,1000,1000,0,20261309,ok,all replicates succeeded; max-t computed over full grid
+primary_log1p_history,Womens Email vs No Email,conversion,history,1000,1000,0,20261309,ok,all replicates succeeded; max-t computed over full grid
+primary_log1p_history,Womens Email vs No Email,visit,history,1000,1000,0,20261309,ok,all replicates succeeded; max-t computed over full grid
+sensitivity_history_segment,Womens Email vs No Email,spend,recency,1000,1000,0,20261310,ok,all replicates succeeded; max-t computed over full grid
+sensitivity_history_segment,Womens Email vs No Email,conversion,recency,1000,1000,0,20261310,ok,all replicates succeeded; max-t computed over full grid
+sensitivity_history_segment,Womens Email vs No Email,visit,recency,1000,1000,0,20261310,ok,all replicates succeeded; max-t computed over full grid
