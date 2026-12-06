@@ -62,7 +62,7 @@ The project checks assignment counts and coding, feature balance, model specific
 
 ### 5. Reporting and dashboard
 
-The reports summarize overall and segment estimates with uncertainty, clear comparison definitions, and plots that show effect sizes rather than only significance labels. A Streamlit dashboard remains future work.
+The reports summarize overall and segment estimates with uncertainty, clear comparison definitions, and plots that show effect sizes rather than only significance labels. The interactive Streamlit presentation is documented below.
 
 ## Data audit
 
@@ -137,7 +137,28 @@ The default uses 1,000 replicates per model and a fixed seed. For a shorter smok
 
 Subgroup significance differences alone are not interpreted as heterogeneity; conclusions rely on direct adjusted interaction and contrast tests. These are exploratory segment effect estimates, not targeting or profitability recommendations. `spend` effects are incremental spending and cannot be interpreted as profit without campaign-cost and contribution-margin data.
 
-Causal forests and the Streamlit dashboard remain future work.
+Causal forests remain future work.
+
+## Streamlit dashboard - Phase 6
+
+The dashboard presents the completed Phase 2–4 outputs and does not load the raw customer CSV or rerun analysis.
+
+Run from the project root:
+
+```bash
+streamlit run dashboard/app.py
+```
+
+It includes the experiment overview, campaign ITT estimates, customer-segment HTE findings, interactive simultaneous-band curves, subgroup estimates, and business interpretation. It reads the existing `reports/tables/*.csv` outputs and displays missing or malformed inputs with a user-facing error. Plotly provides interactive charts.
+
+Dashboard files:
+
+- `dashboard/app.py`: page layout, navigation, controls, and section rendering.
+- `dashboard/data_loader.py`: allowlisted table loading and schema/value validation.
+- `dashboard/components.py`: reusable Plotly figures and formatting helpers.
+- `dashboard/README.md`: dashboard-specific run and data-source notes.
+
+The application is a read-only presentation layer. Statistical values come from generated tables; the figures only format and visualize those stored values.
 
 ## Business interpretation and limitations
 
@@ -149,7 +170,11 @@ Causal interpretation depends on the randomized assignment being valid, outcomes
 
 ```text
 .
-├── dashboard/          # Reserved for future Streamlit presentation layer
+├── dashboard/          # Streamlit presentation layer
+│   ├── app.py
+│   ├── components.py
+│   ├── data_loader.py
+│   └── README.md
 ├── data/
 │   ├── processed/      # Reserved for derived data
 │   └── raw/            # Local source CSV; excluded from Git
@@ -190,8 +215,14 @@ python -m src.causal_inference
 python -m src.heterogeneous_effects
 ```
 
+Launch the dashboard after the generated tables are available:
+
+```bash
+streamlit run dashboard/app.py
+```
+
 The analyses use fixed random seeds for resampling. The project is designed for a standard laptop and does not require distributed computing.
 
 ## Environment
 
-Install the packages listed in `requirements.txt` to reproduce the analysis in a local Python environment. The analysis uses pandas and NumPy, with additional dependencies specified in the requirements file. 
+Install the packages listed in `requirements.txt` to reproduce the analysis in a local Python environment. The analysis uses pandas and NumPy, with additional dependencies specified in the requirements file.
